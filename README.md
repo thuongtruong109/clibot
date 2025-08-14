@@ -1,32 +1,49 @@
 ## Minibot
 
-Minibot is a simple CLI chatbot written in Python that utilizes Google Generative AI to provide responses to user queries. It is designed to be a minimalistic and easy-to-use chatbot that can be run from the command line.
+`Minibot` is a `lightweight` command-line chatbot built with Python, leveraging `Google Generative AI` to answer user queries. Its `minimalistic design` makes it easy to set up and `use directly` from your terminal.
 
-### Setup
+### 🚀 Features
+
+- Simple CLI interface, fast to use
+- Powered by `Google Generative AI`
+- Fast setup and minimal dependencies
+- Customizable for your own use cases
+
+### ⚙️ Prerequisites
+
+- Python `3.7` or higher
+
+### 🛠️ Setup
 
 - Access [Google AI Studio](https://ai.google.dev/) and login with your Google account.
-- Create a new project > create a new API key.
+- `Create a new project` > `create a new API key`.
 - On terminal, run the following command to install dependencies:
   ```bash
   pip install -q -U google-generativeai
   ```
 
-### Usage
+### 💻 Usage
 
-To run the chatbot, you need to set the environment variable `GOOGLE_API_KEY` with your API key. You can do this in your terminal:
+To run the chatbot, you need to set the environment variable `API_KEY` with your API key. You can do this in your terminal:
 
 ```bash
-export GOOGLE_API_KEY='your_api_key_here'
+export API_KEY='your_api_key_here'
 ```
 
 Then, you can run the chatbot application using the following command:
 
 ```bash
-python app.py
+python main.py
+# If you use macOS or Linux, you use python3 command instead:
+python3 main.py
 ```
 
-If you use macOS or Linux, you use python3 command instead:
+### ✨ Example
 
 ```bash
-python3 app.py
+$ python main.py
+
+Minibot: Hello! How can I assist you today?
+You: What is the capital of France?
+Minibot: The capital of France is Paris.
 ```
